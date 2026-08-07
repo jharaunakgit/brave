@@ -42,3 +42,34 @@ From the terminal:
 ```bash
 brave-browser
 ```
+
+Now, considering the fact that KeePassXC is installed on your PC. YOu need to follow the followign steps to make KeePassXC work with Brave.
+
+**1. Install the KeePassXC-Browser extension**
+
+Open the Chrome Web Store in Brave and install the KeePassXC-Browser extension.
+
+**2. Enable browser integration in KeePassXC**
+* Open KeePassXC.
+* Go to Tools → Settings → Browser Integration.
+* Check Enable browser integration.
+* Check Brave in the list of supported browsers.
+* Click OK.
+
+**3. Open your password database**
+
+Open (or create) your .kdbx database and unlock it.
+
+**4. Connect Brave**
+* Click the KeePassXC-Browser extension icon in Brave.
+* Choose Connect.
+* KeePassXC will display a pairing dialog.
+* Click Save and allow access (or the equivalent confirmation button).
+
+The extension is now linked to your database.
+
+**5. Test autofill**
+
+Visit a website with saved credentials.
+
+The extension should detect matching entries.
