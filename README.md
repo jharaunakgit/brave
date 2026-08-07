@@ -2,11 +2,11 @@
 
 Brave can be difficult to deal with for new users. I say so because Linux users have diverse options to install brave on their systems. Something strange happened with me also few days back. It was a weekend and I was having a great day until a dreadful message appeared on my desktop that said failed to update Brave. 
 
-Now, the question was how can that happen. Then, I started looking for answers, since I had installed Brave a long time back(read more than 1 year) and I had no idea how can something go wrong since brave was running fine until then. Additionally, Keepass also started to raise alarms once i reinstalled Brave.  However, after installation, brave started to misbehave with Keepass. That never happened previously. Then, i stumbled upon the fact (eureka!) that Brave was installed from Flatpak and Keepass was also from the same source. 
+Now, the question was how can that happen. Then, I started looking for answers, since I had installed Brave a long time back(read more than 1 year) and I had no idea how can something go wrong since brave was running fine until then. Additionally, KeepassXC also started to raise alarms once i reinstalled Brave.  However, after installation, brave started to misbehave with Keepass. That never happened previously. Then, i stumbled upon the fact (eureka!) that Brave was installed from Flatpak and Keepass was also from the same source. 
 
 Then, I recalled that Flatpak can be difficult to deal with when it comes to making some software work together in tandom. So, then i removed brave again, and reinstalled it from apt. This time the steps I used were the same which i had gone through a year ago and made sure that nothing was mistyped in the terminal(to avoid any unnecessary stress). 
 
-Here I present to you the steps that I had used for the installation from apt and then the steps to sync keepass with brave. 
+Here, I present to you the steps that I had used for the installation from apt and then the steps to sync keepass with brave. 
 
 **1. Update your package list**
 ```bash
@@ -43,7 +43,7 @@ From the terminal:
 brave-browser
 ```
 
-Now, considering the fact that KeePassXC is installed on your PC. YOu need to follow the followign steps to make KeePassXC work with Brave.
+Now, considering the fact that KeePassXC is installed on your PC. You need to follow the followign steps to make KeePassXC work with Brave.
 
 **1. Install the KeePassXC-Browser extension**
 
