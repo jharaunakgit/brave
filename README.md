@@ -1,12 +1,12 @@
-# A Tiny Dispute Between Brave and Keepass That Raised Alarms
+# A Tiny Dispute Between Brave and KeePass That Raised Alarms
 
-Brave can be difficult to deal with for new users. I say so because Linux users have diverse options to install brave on their systems. Something strange happened with me also few days back. It was a weekend and I was having a great day until a dreadful message appeared on my desktop that said failed to update Brave. 
+Brave can be difficult to deal with for new users. I say so because Linux users have diverse options to install Brave on their systems. But something strange happened with me a few days back. It was a weekend, and I was having a great day until a dreadful message appeared on my desktop that said: "Failed to update Brave". 
 
-Now, the question was how can that happen. Then, I started looking for answers, since I had installed Brave a long time back(read more than 1 year) and I had no idea how can something go wrong since brave was running fine until then. Additionally, KeepassXC also started to raise alarms once i reinstalled Brave.  However, after installation, brave started to misbehave with Keepass. That never happened previously. Then, i stumbled upon the fact (eureka!) that Brave was installed from Flatpak and Keepass was also from the same source. 
+Now, the question was how that happened. Then, I started looking for answers, since I had installed Brave a long time back (more than 1 year ago) and I had no idea how something went wrong, since Brave was running fine until then. Additionally, KeePassXC also started to raise alarms once I reinstalled Brave.  However, after installation, Brave started to misbehave with KeePassXC. That never happened previously. Then, I stumbled upon the fact (eureka!) that Brave was installed from Flatpak and KeePassXC was also from the same source. 
 
-Then, I recalled that Flatpak can be difficult to deal with when it comes to making some software work together in tandom. So, then i removed brave again, and reinstalled it from apt. This time the steps I used were the same which i had gone through a year ago and made sure that nothing was mistyped in the terminal(to avoid any unnecessary stress). 
+Then, I recalled that Flatpak can be difficult to deal with when it comes to making some software work together in tandem. So, then I removed brave again, and reinstalled it from apt. This time, the steps I used were the same ones I had gone through a year ago, and I made sure that nothing was mistyped in the terminal(to avoid any unnecessary stress). 
 
-Here, I present to you the steps that I had used for the installation from apt and then the steps to sync keepass with brave. 
+Here, I present to you the steps that I used for the installation from apt and then the steps to sync KeePass with Brave. 
 
 **1. Update your package list**
 ```bash
