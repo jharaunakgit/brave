@@ -8,35 +8,35 @@ Then, I recalled that Flatpak can be difficult to deal with when it comes to mak
 
 Here I present to you the steps that I had used for the installation from apt and then the steps to sync keepass with brave. 
 
-1. Update your package list
+**1. Update your package list**
 ```bash
 sudo apt update
 ```
-2. Install the required package
+**2. Install the required package**
 ```bash
 sudo apt install curl
 ```
-3. Add Brave's signing key
+**3. Add Brave's signing key**
 ```bash
 sudo curl -fsSLo /usr/share/keyrings/brave-browser-archive-keyring.gpg \
 https://brave-browser-apt-release.s3.brave.com/brave-browser-archive-keyring.gpg
 ```
-4. Add the Brave repository
+**4. Add the Brave repository**
 
 Brave now recommends using a .sources file:
 ```bash
 sudo curl -fsSLo /etc/apt/sources.list.d/brave-browser-release.sources \
 https://brave-browser-apt-release.s3.brave.com/brave-browser.sources
 ```
-5. Update APT
+**5. Update APT**
 ```bash
 sudo apt update
 ```
-6. Install Brave
+**6. Install Brave**
 ```bash
 sudo apt install brave-browser
 ```
-7. Launch Brave
+**7. Launch Brave**
 
 From the terminal:
 ```bash
